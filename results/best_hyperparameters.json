@@ -1,0 +1,13 @@
+{
+    "best_params": {
+        "learning_rate": 0.002216807012507463,
+        "gamma": 0.9493062752421517,
+        "epsilon_decay": 0.9896349412900652,
+        "batch_size": 32,
+        "hidden_dim": 64
+    },
+    "best_score": 970.2311326980591,
+    "avg_reward": 459.12001231511437,
+    "avg_success": 0.5111111203829447,
+    "avg_steps": 179.4
+}
